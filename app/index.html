@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Opening Riva on the App Store…</title>
+<noscript><meta http-equiv="refresh" content="0; url=https://apps.apple.com/app/id6830565763"></noscript>
+<script>
+(function(){
+  // App Store campaign link. PT = your App Store Connect provider token (App Analytics > Campaigns > Generate link).
+  // Leave empty until Shasha supplies it; without pt Apple will not attribute the campaign, but the redirect still works.
+  var PT = "";
+  var APP = "https://apps.apple.com/app/apple-store/id6830565763";
+  var q = new URLSearchParams(location.search);
+  var src = (q.get("src") || q.get("ct") || "web").replace(/[^A-Za-z0-9_\-]/g,"").slice(0,40) || "web";
+  var url = APP + "?mt=8";
+  if (PT) url += "&pt=" + encodeURIComponent(PT) + "&ct=" + encodeURIComponent(src);
+  location.replace(url);
+})();
+</script>
+<style>body{font-family:-apple-system,sans-serif;background:#F4F0E5;color:#0E3C32;text-align:center;padding:60px 20px}</style>
+</head><body><p>Opening Riva on the App Store…</p><p><a href="https://apps.apple.com/app/id6830565763">Tap here if nothing happens</a></p></body></html>
